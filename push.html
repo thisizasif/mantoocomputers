@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>FCM Code | MANTOO COMPUTERS</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            background: #f4faf7;
+            color: #10231c;
+            line-height: 1.6;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .wrap {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 20px;
+            color: #0f4d3a;
+            margin-bottom: 4px;
+        }
+
+        p.lead {
+            font-size: 13px;
+            color: #5f7a6f;
+            margin-top: 0;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #d9e8e1;
+            border-radius: 12px;
+            padding: 18px;
+            margin-bottom: 16px;
+        }
+
+        .card h2 {
+            font-size: 14px;
+            color: #0f4d3a;
+            margin: 0 0 10px;
+        }
+
+        pre {
+            background: #06251c;
+            color: #d8f9be;
+            padding: 14px;
+            border-radius: 10px;
+            overflow-x: auto;
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        button {
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 9px 16px;
+            border-radius: 8px;
+            border: 0;
+            cursor: pointer;
+            background: #146348;
+            color: #fff;
+            margin-right: 8px;
+            margin-top: 8px;
+        }
+
+        button:hover {
+            background: #0f4d3a;
+        }
+
+        button.amber {
+            background: #d97706;
+        }
+
+        button.amber:hover {
+            background: #b45309;
+        }
+
+        button.outline {
+            background: transparent;
+            color: #10231c;
+            border: 1.5px solid #d9e8e1;
+        }
+
+        .token-list {
+            max-height: 260px;
+            overflow-y: auto;
+            border: 1px solid #d9e8e1;
+            border-radius: 10px;
+            background: #f4faf7;
+            padding: 8px;
+            margin-top: 10px;
+        }
+
+        .token-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 1px solid #e9f2ee;
+            border-radius: 8px;
+            padding: 8px 10px;
+            margin-bottom: 6px;
+            font-size: 11px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .token-item input {
+            accent-color: #146348;
+        }
+
+        .token-item span {
+            flex: 1;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .token-item button {
+            margin: 0;
+            padding: 4px 9px;
+            font-size: 11px;
+            background: transparent;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+        }
+
+        .token-item button:hover {
+            background: #fef2f2;
+        }
+
+        .status {
+            font-size: 13px;
+            font-weight: 600;
+            margin-top: 10px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .status.show {
+            display: block;
+        }
+
+        .status.ok {
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        .status.err {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+
+        .status.info {
+            background: #fffbeb;
+            color: #b45309;
+        }
+
+        .count {
+            font-size: 11px;
+            font-weight: 800;
+            padding: 3px 9px;
+            border-radius: 100px;
+            background: #e3f5ec;
+            color: #146348;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1.5px solid #d9e8e1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 13px;
+            margin-top: 6px;
+            outline: none;
+        }
+
+        input[type="text"]:focus,
+        textarea:focus {
+            border-color: #146348;
+        }
+
+        textarea {
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            color: #3d5a4f;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <h1>FCM Code Reference</h1>
+        <p class="lead">Admin-only. Contains the FCM setup code and a small token helper.</p>
+
+        <!-- 1. SERVICE WORKER CODE -->
+        <div class="card">
+            <h2>1. firebase-messaging-sw.js (place at site root)</h2>
+            <pre id="swCode">importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
+importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js');
+
+firebase.initializeApp({
+  apiKey: "AIzaSyBqXK18oDI4i9S-YnAa6qeuc5YAZcVM-wQ",
+  authDomain: "mcomputers.firebaseapp.com",
+  databaseURL: "https://mcomputers-default-rtdb.firebaseio.com",
+  projectId: "mcomputers",
+  storageBucket: "mcomputers.firebasestorage.app",
+  messagingSenderId: "732900157610",
+  appId: "1:732900157610:web:f671760521e187d05ac8d3"
+});
+
+const messaging = firebase.messaging();
+
+messaging.onBackgroundMessage((payload) => {
+  const { title, body, icon } = payload.notification || {};
+  self.registration.showNotification(title || 'MANTOO COMPUTERS', {
+    body: body || 'You have a new notice.',
+    icon: icon || '/src/logo.jpg'
+  });
+});</pre>
+            <button class="outline" onclick="copyEl('swCode')">Copy</button>
+        </div>
+
+        <!-- 2. CLIENT CODE -->
+        <div class="card">
+            <h2>2. FCM client code (add to notices.html)</h2>
+            <pre id="clientCode">&lt;script type="module"&gt;
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getMessaging, getToken, onMessage } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging.js";
+import { getDatabase, ref, set } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBqXK18oDI4i9S-YnAa6qeuc5YAZcVM-wQ",
+  authDomain: "mcomputers.firebaseapp.com",
+  databaseURL: "https://mcomputers-default-rtdb.firebaseio.com",
+  projectId: "mcomputers",
+  storageBucket: "mcomputers.firebasestorage.app",
+  messagingSenderId: "732900157610",
+  appId: "1:732900157610:web:f671760521e187d05ac8d3"
+};
+
+const VAPID_KEY = "BLauq1Cdd2KSHjFVAUC-Nd5vConqrnkpoTNXoFUXUiVTg-ROjqgU4cWt8gszyOj0Yig74D0vfcFu22fID6A5IDs";
+
+const app = initializeApp(firebaseConfig);
+const messaging = getMessaging(app);
+const db = getDatabase(app);
+
+const enableBtn = document.getElementById('enableNotifications');
+
+async function registerSW() {
+  if (!('serviceWorker' in navigator)) return null;
+  const reg = await navigator.serviceWorker.register('/firebase-messaging-sw.js', {
+    scope: '/firebase-cloud-messaging-push-scope'
+  });
+  await navigator.serviceWorker.ready;
+  return reg;
+}
+
+async function saveToken() {
+  const swReg = await registerSW();
+  if (!swReg) throw new Error('Service worker failed');
+  const token = await getToken(messaging, {
+    vapidKey: VAPID_KEY,
+    serviceWorkerRegistration: swReg
+  });
+  if (!token) return;
+  await set(ref(db, 'fcmTokens/' + token), {
+    token,
+    createdAt: new Date().toISOString(),
+    userAgent: navigator.userAgent
+  });
+  console.log('Token saved:', token);
+}
+
+enableBtn?.addEventListener('click', async () => {
+  const permission = await Notification.requestPermission();
+  if (permission !== 'granted') return alert('Permission denied');
+  await saveToken();
+  enableBtn.textContent = 'Notifications Enabled';
+  enableBtn.disabled = true;
+});
+
+onMessage(messaging, (payload) => {
+  const n = payload.notification || {};
+  new Notification(n.title || 'MANTOO COMPUTERS', {
+    body: n.body || 'New notice',
+    icon: n.icon || '/src/logo.jpg'
+  });
+});
+&lt;/script&gt;</pre>
+            <button class="outline" onclick="copyEl('clientCode')">Copy</button>
+        </div>
+
+        <!-- 3. SEND PAYLOAD -->
+        <div class="card">
+            <h2>3. Prepare a send payload</h2>
+            <label>Title</label>
+            <input type="text" id="notifTitle" placeholder="New Notice Available">
+            <label>Body</label>
+            <textarea id="notifBody" placeholder="Write the notification message..."></textarea>
+            <label>Icon URL (optional)</label>
+            <input type="text" id="notifIcon" placeholder="https://...">
+            <label>Click URL (optional)</label>
+            <input type="text" id="notifClick" placeholder="https://...">
+            <button class="amber" onclick="buildPayload()">Copy Payload + Open Console</button>
+            <div class="status" id="payloadStatus"></div>
+        </div>
+
+        <!-- 4. TOKENS -->
+        <div class="card">
+            <h2>4. Subscribed devices <span class="count" id="tokenCount">0</span></h2>
+            <div id="tokenList" class="token-list">Loading...</div>
+            <button class="outline" onclick="selectAllTokens()">Select All</button>
+            <button class="outline" onclick="copySelectedTokens()">Copy Selected</button>
+            <button class="outline" onclick="clearTokens()">Clear All</button>
+            <div class="status" id="tokenStatus"></div>
+        </div>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getDatabase, ref, onValue, remove } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyBqXK18oDI4i9S-YnAa6qeuc5YAZcVM-wQ",
+            authDomain: "mcomputers.firebaseapp.com",
+            databaseURL: "https://mcomputers-default-rtdb.firebaseio.com",
+            projectId: "mcomputers",
+            storageBucket: "mcomputers.firebasestorage.app",
+            messagingSenderId: "732900157610",
+            appId: "1:732900157610:web:f671760521e187d05ac8d3"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getDatabase(app);
+
+        const tokenListEl = document.getElementById('tokenList');
+        const tokenCountEl = document.getElementById('tokenCount');
+        const tokenStatusEl = document.getElementById('tokenStatus');
+        const payloadStatusEl = document.getElementById('payloadStatus');
+
+        let tokens = [];
+
+        function status(el, type, msg) {
+            el.className = 'status show ' + type;
+            el.textContent = msg;
+            setTimeout(() => el.classList.remove('show'), 5000);
+        }
+
+        function renderTokens() {
+            tokenCountEl.textContent = tokens.length;
+            if (!tokens.length) {
+                tokenListEl.innerHTML = '<div style="padding:16px;text-align:center;color:#5f7a6f;font-size:12px;">No subscribed devices yet.</div>';
+                return;
+            }
+            tokenListEl.innerHTML = '';
+            tokens.forEach((t, i) => {
+                const row = document.createElement('div');
+                row.className = 'token-item';
+                const cb = document.createElement('input');
+                cb.type = 'checkbox';
+                cb.dataset.token = t.token;
+                cb.addEventListener('change', () => row.style.background = cb.checked ? '#f0faf5' : '');
+                const span = document.createElement('span');
+                span.textContent = t.token;
+                const del = document.createElement('button');
+                del.textContent = '✕';
+                del.title = 'Remove';
+                del.onclick = () => removeToken(t._key);
+                row.append(cb, span, del);
+                tokenListEl.appendChild(row);
+            });
+        }
+
+        async function removeToken(key) {
+            try {
+                await remove(ref(db, 'fcmTokens/' + key));
+                status(tokenStatusEl, 'ok', 'Device removed.');
+            } catch (e) {
+                status(tokenStatusEl, 'err', 'Could not remove device.');
+            }
+        }
+
+        window.selectAllTokens = () => {
+            const cbs = tokenListEl.querySelectorAll('input[type=checkbox]');
+            const all = Array.from(cbs).every(c => c.checked);
+            cbs.forEach(cb => {
+                cb.checked = !all;
+                cb.closest('.token-item').style.background = cb.checked ? '#f0faf5' : '';
+            });
+        };
+
+        window.copySelectedTokens = async () => {
+            const sel = Array.from(tokenListEl.querySelectorAll('input[type=checkbox]:checked')).map(c => c.dataset.token);
+            if (!sel.length) return status(tokenStatusEl, 'info', 'Select at least one device.');
+            try {
+                await navigator.clipboard.writeText(sel.join('\n'));
+                status(tokenStatusEl, 'ok', sel.length + ' token(s) copied.');
+            } catch (e) {
+                status(tokenStatusEl, 'err', 'Copy failed.');
+            }
+        };
+
+        window.clearTokens = async () => {
+            if (!confirm('Remove all subscribed devices?')) return;
+            try {
+                await remove(ref(db, 'fcmTokens'));
+                status(tokenStatusEl, 'ok', 'All devices cleared.');
+            } catch (e) {
+                status(tokenStatusEl, 'err', 'Could not clear devices.');
+            }
+        };
+
+        window.buildPayload = async () => {
+            const title = document.getElementById('notifTitle').value.trim();
+            const body = document.getElementById('notifBody').value.trim();
+            const icon = document.getElementById('notifIcon').value.trim();
+            const click = document.getElementById('notifClick').value.trim();
+
+            if (!title || !body) return status(payloadStatusEl, 'err', 'Title and body are required.');
+
+            const selected = Array.from(tokenListEl.querySelectorAll('input[type=checkbox]:checked')).map(c => c.dataset.token);
+            const payload =
+                'TITLE: ' + title + '\n' +
+                'BODY: ' + body + '\n' +
+                (icon ? 'ICON: ' + icon + '\n' : '') +
+                (click ? 'CLICK: ' + click + '\n' : '') +
+                'TOKENS (' + (selected.length || 'ALL') + '):\n' +
+                (selected.length ? selected.join('\n') : '(send to all via topic)');
+
+            try { await navigator.clipboard.writeText(payload); } catch (e) {}
+
+            status(payloadStatusEl, 'ok', 'Payload copied. Opening Firebase Console...');
+            setTimeout(() => {
+                window.open('https://console.firebase.google.com/project/mcomputers/notification/compose', '_blank', 'noopener');
+            }, 700);
+        };
+
+        window.copyEl = (id) => {
+            const text = document.getElementById(id).textContent;
+            navigator.clipboard.writeText(text).then(() => alert('Copied to clipboard!'));
+        };
+
+        // Live load tokens
+        onValue(ref(db, 'fcmTokens'), snap => {
+            const data = snap.val() || {};
+            tokens = Object.entries(data).map(([k, v]) => Object.assign({ _key: k }, v));
+            renderTokens();
+        }, err => {
+            tokenListEl.innerHTML = '<div style="padding:16px;color:#dc2626;font-size:12px;">Error: ' + err.message + '</div>';
+        });
+    </script>
+</body>
+
+</html>

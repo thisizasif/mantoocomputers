@@ -1,0 +1,2311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MANTOO COMPUTERS Notices — Latest updates, announcements and important information in Feeripora, Shopian.">
+    <meta name="theme-color" content="#0b3d2e">
+    <title>Notices | MANTOO COMPUTERS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --forest-950: #06251c;
+            --forest-900: #0b3d2e;
+            --forest-800: #0f4d3a;
+            --forest-700: #146348;
+            --forest-600: #1a7a58;
+            --forest-500: #22946b;
+            --mint-100: #e3f5ec;
+            --mint-50: #f0faf5;
+            --amber-500: #f59e0b;
+            --amber-600: #d97706;
+            --amber-400: #fbbf24;
+            --amber-50: #fffbeb;
+            --ink: #10231c;
+            --ink-soft: #3d5a4f;
+            --muted: #5f7a6f;
+            --line: #d9e8e1;
+            --line-soft: #e9f2ee;
+            --bg: #f4faf7;
+            --white: #ffffff;
+            --blue: #2563eb;
+            --red: #dc2626;
+            --shadow-xs: 0 1px 2px rgba(6, 37, 28, .04);
+            --shadow-sm: 0 2px 10px rgba(6, 37, 28, .05);
+            --shadow-md: 0 10px 30px rgba(6, 37, 28, .09);
+            --shadow-lg: 0 24px 60px rgba(6, 37, 28, .14);
+            --shadow-xl: 0 32px 100px rgba(6, 37, 28, .25);
+            --r-sm: 10px;
+            --r: 16px;
+            --r-lg: 24px;
+            --r-xl: 32px;
+            --ease: cubic-bezier(.4, 0, .2, 1);
+            --ease-out: cubic-bezier(.16, 1, .3, 1);
+            --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+            --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            --header-h: 76px;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.65;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            min-height: 100dvh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .wrap {
+            width: min(1160px, 92%);
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+        header.site-header {
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(217, 232, 225, .8);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: box-shadow .35s var(--ease), background .35s var(--ease);
+        }
+
+        header.site-header.scrolled {
+            background: rgba(255, 255, 255, .98);
+            box-shadow: 0 8px 32px rgba(6, 37, 28, .1);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: var(--header-h);
+            transition: min-height .35s var(--ease);
+        }
+
+        header.site-header.scrolled .nav {
+            min-height: 66px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--mint-50), var(--mint-100));
+            padding: 4px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 10px rgba(11, 61, 46, .12);
+            transition: transform .4s var(--ease-spring);
+        }
+
+        .brand:hover img {
+            transform: rotate(-5deg) scale(1.06);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .brand-text strong {
+            font-family: var(--font-display);
+            font-size: 16.5px;
+            font-weight: 800;
+            color: var(--forest-800);
+        }
+
+        .brand-text strong .accent {
+            color: var(--amber-600);
+        }
+
+        .brand-text small {
+            font-size: 9.5px;
+            letter-spacing: 1.4px;
+            color: var(--muted);
+            font-weight: 700;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            font-size: 14px;
+            font-weight: 600;
+            background: var(--mint-50);
+            padding: 5px;
+            border-radius: 100px;
+            border: 1px solid var(--line-soft);
+        }
+
+        .nav-links a {
+            padding: 9px 15px;
+            border-radius: 100px;
+            color: var(--ink-soft);
+            transition: color .25s, background .25s, box-shadow .25s;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links a[aria-current="page"] {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links .btn {
+            margin-left: 8px;
+            padding: 10px 20px;
+            font-size: 14px;
+            border-radius: 100px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-family: var(--font-display);
+            background: var(--forest-600);
+            color: var(--white);
+            border: 0;
+            cursor: pointer;
+            transition: background .2s, transform .2s var(--ease-spring), box-shadow .25s var(--ease);
+            font-size: 15px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: var(--forest-700);
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .28);
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0) scale(.985);
+        }
+
+        .btn i {
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .btn.outline {
+            background: transparent;
+            color: var(--ink);
+            border: 1.5px solid var(--line);
+        }
+
+        .btn.outline:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+            box-shadow: none;
+        }
+
+        .btn.amber {
+            background: linear-gradient(135deg, var(--amber-500), var(--amber-600));
+            color: #fff;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, .25);
+        }
+
+        .btn.amber:hover {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            box-shadow: 0 10px 30px rgba(245, 158, 11, .35);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--line-soft);
+            background: var(--mint-50);
+            cursor: pointer;
+            border-radius: 13px;
+            transition: background .2s;
+            flex-shrink: 0;
+        }
+
+        .hamburger:hover {
+            background: var(--mint-100);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 20px;
+            height: 2.5px;
+            background: var(--forest-800);
+            border-radius: 2px;
+            transition: transform .4s var(--ease-spring), opacity .25s var(--ease);
+            transform-origin: center;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
+
+        /* MOBILE MENU */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(6, 37, 28, .55);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .4s var(--ease), visibility .4s var(--ease);
+            overflow: hidden;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-menu-panel {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: min(340px, 88%);
+            height: 100%;
+            max-height: 100dvh;
+            background: var(--white);
+            padding: 86px 22px 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            transform: translateX(100%);
+            transition: transform .45s var(--ease-out);
+            box-shadow: -16px 0 50px rgba(0, 0, 0, .2);
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+        }
+
+        .mobile-menu.open .mobile-menu-panel {
+            transform: translateX(0);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 22px;
+            right: 22px;
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            border: none;
+            background: var(--mint-50);
+            color: var(--forest-800);
+            font-size: 19px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background .2s, transform .35s var(--ease-spring);
+        }
+
+        .mobile-menu-close:hover {
+            background: var(--mint-100);
+            transform: rotate(90deg);
+        }
+
+        .mobile-menu-panel a.m-link {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 14px;
+            border-radius: 13px;
+            font-size: 15.5px;
+            font-weight: 600;
+            color: var(--forest-800);
+            transition: background .2s, color .2s, transform .25s var(--ease);
+        }
+
+        .mobile-menu-panel a.m-link:hover {
+            background: var(--mint-50);
+            color: var(--forest-700);
+            transform: translateX(4px);
+        }
+
+        .mobile-menu-panel a.m-link .m-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            background: var(--mint-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 16px;
+            color: var(--forest-700);
+        }
+
+        .mobile-menu-panel .btn {
+            margin-top: 14px;
+            padding: 15px 20px;
+            font-size: 15.5px;
+            justify-content: center;
+        }
+
+        /* PAGE HERO */
+        .page-hero {
+            background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 45%, var(--forest-600) 100%);
+            color: #fff;
+            padding: 72px 0 80px;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -55%;
+            right: -10%;
+            width: 560px;
+            height: 560px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .14), transparent 66%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page-hero-inner {
+            max-width: 680px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: var(--amber-400);
+            margin-bottom: 14px;
+            background: rgba(245, 158, 11, .1);
+            padding: 7px 15px;
+            border-radius: 100px;
+            border: 1px solid rgba(245, 158, 11, .25);
+        }
+
+        .eyebrow .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--amber-400);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: .6;
+                transform: scale(1.3);
+            }
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.08;
+            letter-spacing: -1.8px;
+            margin-bottom: 14px;
+        }
+
+        .page-hero h1 .accent {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .page-hero p {
+            color: #d6ebe0;
+            font-size: clamp(15px, 1.8vw, 17px);
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        /* ============================================================
+           NOTIFICATION BANNER (FCM)
+           ============================================================ */
+        .notify-banner {
+            background: linear-gradient(135deg, var(--forest-900) 0%, var(--forest-700) 100%);
+            border-radius: var(--r-lg);
+            padding: 20px 24px;
+            margin: 26px 0 0;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 16px 40px rgba(6, 37, 28, .22);
+        }
+
+        .notify-banner.hidden {
+            display: none;
+        }
+
+        .notify-banner::after {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -6%;
+            width: 260px;
+            height: 260px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .18), transparent 68%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .notify-banner-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .notify-banner-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 13px;
+            background: rgba(245, 158, 11, .18);
+            border: 1px solid rgba(245, 158, 11, .3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            color: var(--amber-400);
+            flex-shrink: 0;
+            animation: bellRing 3s ease-in-out infinite;
+        }
+
+        @keyframes bellRing {
+
+            0%,
+            100% {
+                transform: rotate(0deg);
+            }
+
+            10% {
+                transform: rotate(-12deg);
+            }
+
+            20% {
+                transform: rotate(10deg);
+            }
+
+            30% {
+                transform: rotate(-8deg);
+            }
+
+            40% {
+                transform: rotate(6deg);
+            }
+
+            50% {
+                transform: rotate(0deg);
+            }
+        }
+
+        .notify-banner-text h3 {
+            font-family: var(--font-display);
+            font-size: 16px;
+            font-weight: 800;
+            margin: 0 0 3px;
+            letter-spacing: -.3px;
+        }
+
+        .notify-banner-text p {
+            font-size: 12.5px;
+            color: #c9e8da;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .notify-banner-btn {
+            position: relative;
+            z-index: 1;
+            flex-shrink: 0;
+            padding: 11px 22px;
+            font-size: 13.5px;
+        }
+
+        .notify-banner-btn.enabled {
+            background: rgba(255, 255, 255, .14);
+            color: #fff;
+            border: 1.5px solid rgba(255, 255, 255, .25);
+            box-shadow: none;
+            transform: none;
+        }
+
+        .notify-banner-btn.enabled:hover {
+            background: rgba(255, 255, 255, .2);
+            box-shadow: none;
+            transform: none;
+        }
+
+        .notify-banner-btn:disabled {
+            cursor: default;
+        }
+
+        /* FILTER BAR */
+        .filter-section {
+            padding: 40px 0 8px;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border-radius: 100px;
+            border: 1.5px solid var(--line);
+            background: var(--white);
+            color: var(--ink-soft);
+            font-weight: 700;
+            font-size: 13.5px;
+            cursor: pointer;
+            transition: all .25s var(--ease);
+            font-family: var(--font-display);
+            white-space: nowrap;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            color: #fff;
+            border-color: transparent;
+            box-shadow: 0 6px 18px rgba(20, 99, 72, .25);
+        }
+
+        /* NOTICES */
+        .notices-section {
+            padding: 36px 0 84px;
+        }
+
+        .notices-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .notice-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--r-lg);
+            padding: 24px 26px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            transition: transform .35s var(--ease-out), box-shadow .35s var(--ease), border-color .3s;
+            box-shadow: var(--shadow-xs);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .notice-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, var(--forest-600), var(--amber-400));
+            transform: scaleY(0);
+            transform-origin: top;
+            transition: transform .4s var(--ease-out);
+        }
+
+        .notice-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .notice-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .notice-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 21px;
+            color: #fff;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px -6px rgba(0, 0, 0, .18);
+            transition: transform .4s var(--ease-spring);
+        }
+
+        .notice-card:hover .notice-icon {
+            transform: scale(1.08) rotate(-6deg);
+        }
+
+        .notice-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .notice-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .notice-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 9.5px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 100px;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            border: 1px solid transparent;
+        }
+
+        .tag-new {
+            background: #fef2f2;
+            color: var(--red);
+            border-color: #fecaca;
+            animation: blink 1.6s ease-in-out infinite;
+        }
+
+        .tag-live {
+            background: #dcfce7;
+            color: #15803d;
+            border-color: #bbf7d0;
+        }
+
+        .tag-govt {
+            background: #eff6ff;
+            color: var(--blue);
+            border-color: #bfdbfe;
+        }
+
+        .tag-info {
+            background: var(--amber-50);
+            color: var(--amber-600);
+            border-color: #fde68a;
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: .55;
+            }
+        }
+
+        .notice-meta {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--muted);
+            flex-wrap: wrap;
+        }
+
+        .notice-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .notice-meta i {
+            font-size: 10px;
+            color: var(--amber-600);
+        }
+
+        .notice-title {
+            font-family: var(--font-display);
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.3;
+            letter-spacing: -.4px;
+            margin-bottom: 6px;
+        }
+
+        .notice-desc {
+            font-size: 14.5px;
+            color: var(--muted);
+            line-height: 1.65;
+            margin-bottom: 14px;
+        }
+
+        .notice-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .notice-actions .btn {
+            padding: 10px 18px;
+            font-size: 13px;
+            border-radius: 100px;
+        }
+
+        /* EMPTY STATE */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--muted);
+            display: none;
+        }
+
+        .empty-state.show {
+            display: block;
+        }
+
+        .empty-state i {
+            font-size: 42px;
+            color: var(--line);
+            margin-bottom: 14px;
+        }
+
+        /* NOTICE MODAL */
+        .notice-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .3s var(--ease), visibility .3s var(--ease);
+        }
+
+        .notice-modal.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .notice-modal-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(6, 37, 28, .65);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .notice-modal-dialog {
+            position: relative;
+            background: var(--white);
+            border-radius: var(--r-xl);
+            max-width: 680px;
+            width: 100%;
+            max-height: 90vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-xl);
+            transform: translateY(30px) scale(.96);
+            transition: transform .4s var(--ease-out);
+            z-index: 1;
+        }
+
+        .notice-modal.open .notice-modal-dialog {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--forest-800), var(--forest-600));
+            color: #fff;
+            padding: 26px 28px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .modal-header::after {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -10%;
+            width: 220px;
+            height: 220px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .18), transparent 68%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .modal-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: #fff;
+            flex-shrink: 0;
+            background: rgba(255, 255, 255, .14);
+            border: 1px solid rgba(255, 255, 255, .18);
+            position: relative;
+            z-index: 1;
+        }
+
+        .modal-header-text {
+            flex: 1;
+            min-width: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .modal-header-text .notice-tag {
+            margin-bottom: 8px;
+        }
+
+        .modal-header-text h2 {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -.5px;
+            margin: 0;
+            color: #fff;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            border: none;
+            background: rgba(255, 255, 255, .14);
+            color: #fff;
+            font-size: 17px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background .2s, transform .35s var(--ease-spring);
+            z-index: 2;
+        }
+
+        .modal-close:hover {
+            background: rgba(255, 255, 255, .25);
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: 28px;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .modal-meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            padding-bottom: 18px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--line-soft);
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--muted);
+        }
+
+        .modal-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .modal-meta i {
+            font-size: 12px;
+            color: var(--amber-600);
+        }
+
+        .modal-body p {
+            font-size: 15.5px;
+            color: var(--ink-soft);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .modal-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .modal-body .highlight-box {
+            background: var(--mint-50);
+            border-left: 4px solid var(--forest-600);
+            border-radius: var(--r-sm);
+            padding: 16px 18px;
+            margin: 18px 0;
+            font-size: 14px;
+            color: var(--ink-soft);
+            line-height: 1.7;
+        }
+
+        .modal-body .highlight-box strong {
+            color: var(--forest-700);
+        }
+
+        .modal-footer {
+            padding: 20px 28px;
+            border-top: 1px solid var(--line-soft);
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            background: var(--bg);
+            flex-shrink: 0;
+        }
+
+        .modal-footer .btn {
+            flex: 1;
+            min-width: 150px;
+            padding: 12px 20px;
+            font-size: 14px;
+        }
+
+        /* CTA BANNER */
+        .cta-section {
+            padding: 0 0 84px;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 40%, var(--forest-600) 100%);
+            border-radius: var(--r-xl);
+            padding: 52px 44px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 26px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 32px 80px rgba(6, 37, 28, .3);
+        }
+
+        .cta-banner::after {
+            content: '';
+            position: absolute;
+            top: -55%;
+            right: -8%;
+            width: 480px;
+            height: 480px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .16), transparent 66%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .cta-banner>div {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-banner h2 {
+            color: #fff;
+            margin: 0 0 8px;
+            font-size: clamp(22px, 3.4vw, 32px);
+            letter-spacing: -1px;
+        }
+
+        .cta-banner p {
+            color: #c9e8da;
+            margin: 0;
+            font-size: clamp(14px, 1.6vw, 16px);
+        }
+
+        .cta-banner .btn {
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+            padding: 15px 28px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--forest-950);
+            color: #c9e8da;
+            padding: 52px 0 30px;
+            font-size: 14px;
+            margin-top: auto;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--amber-500), transparent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 32px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 14px;
+        }
+
+        .footer-brand img {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, .08);
+            padding: 4px;
+        }
+
+        .footer-brand strong {
+            font-family: var(--font-display);
+            font-size: 16px;
+        }
+
+        .footer-brand small {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            color: #9fd4bd;
+            font-weight: 600;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .footer-col h5 {
+            font-family: var(--font-display);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+        }
+
+        .footer-col a,
+        .footer-col p {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 6px 0;
+            color: #c9e8da;
+            transition: color .2s, transform .25s var(--ease);
+            font-size: 14px;
+        }
+
+        .footer-col a:hover {
+            color: var(--amber-400);
+            transform: translateX(4px);
+        }
+
+        .footer-col i {
+            color: var(--amber-400);
+            font-size: 13px;
+            margin-top: 3px;
+            width: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .09);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 13px;
+            color: #9fd4bd;
+        }
+
+        /* FLOATING */
+        .float-btn {
+            position: fixed;
+            bottom: 26px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #fff;
+            z-index: 90;
+            transition: transform .3s var(--ease-spring), box-shadow .3s;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .float-whatsapp {
+            right: 24px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, .4);
+        }
+
+        .float-robot {
+            left: 24px;
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .35);
+            position: relative;
+        }
+
+        .float-robot::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid rgba(245, 158, 11, .5);
+            animation: robotRing 2.4s ease-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes robotRing {
+            0% {
+                transform: scale(1);
+                opacity: .7;
+            }
+
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--amber-500);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav {
+                min-height: 68px;
+            }
+
+            .brand img {
+                width: 44px;
+                height: 44px;
+            }
+
+            .brand-text strong {
+                font-size: 15px;
+            }
+
+            .brand-text small {
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .page-hero {
+                padding: 52px 0 56px;
+            }
+
+            .notify-banner {
+                padding: 16px;
+                gap: 12px;
+                flex-direction: column;
+                align-items: flex-start;
+                margin-top: 20px;
+            }
+
+            .notify-banner-left {
+                gap: 12px;
+                min-width: 0;
+            }
+
+            .notify-banner-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+                border-radius: 11px;
+            }
+
+            .notify-banner-text h3 {
+                font-size: 14.5px;
+            }
+
+            .notify-banner-text p {
+                font-size: 12px;
+            }
+
+            .notify-banner-btn {
+                width: 100%;
+                justify-content: center;
+                padding: 11px 18px;
+                font-size: 13px;
+            }
+
+            .notices-list {
+                gap: 12px;
+            }
+
+            .notice-card {
+                flex-direction: row;
+                align-items: flex-start;
+                padding: 16px 16px 16px 14px;
+                gap: 14px;
+                border-radius: var(--r);
+            }
+
+            .notice-icon {
+                width: 44px;
+                height: 44px;
+                font-size: 17px;
+                border-radius: 12px;
+            }
+
+            .notice-content {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .notice-head {
+                gap: 8px;
+                margin-bottom: 5px;
+            }
+
+            .notice-tag {
+                font-size: 8.5px;
+                padding: 3px 8px;
+            }
+
+            .notice-meta {
+                gap: 10px;
+                font-size: 10.5px;
+            }
+
+            .notice-title {
+                font-size: 16px;
+                margin-bottom: 4px;
+                line-height: 1.3;
+            }
+
+            .notice-desc {
+                font-size: 13px;
+                line-height: 1.5;
+                margin-bottom: 10px;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            .notice-actions {
+                gap: 8px;
+            }
+
+            .notice-actions .btn {
+                padding: 8px 14px;
+                font-size: 12.5px;
+                border-radius: 100px;
+            }
+
+            .notice-actions .btn i {
+                font-size: 12px;
+            }
+
+            .cta-banner {
+                padding: 36px 24px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .cta-banner .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 26px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .notice-modal-dialog {
+                max-height: 92vh;
+            }
+
+            .modal-header {
+                padding: 20px;
+                gap: 12px;
+            }
+
+            .modal-icon {
+                width: 44px;
+                height: 44px;
+                font-size: 18px;
+                border-radius: 12px;
+            }
+
+            .modal-header-text h2 {
+                font-size: 18px;
+            }
+
+            .modal-body {
+                padding: 20px;
+            }
+
+            .modal-body p {
+                font-size: 14.5px;
+                line-height: 1.7;
+            }
+
+            .modal-footer {
+                padding: 14px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .wrap {
+                width: 94%;
+            }
+
+            :root {
+                --header-h: 64px;
+            }
+
+            .brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .brand-text strong {
+                font-size: 14px;
+            }
+
+            .filter-btn {
+                padding: 9px 15px;
+                font-size: 12.5px;
+            }
+
+            .mobile-menu-panel {
+                width: 100%;
+                padding: 78px 18px 28px;
+            }
+
+            .float-btn {
+                width: 52px;
+                height: 52px;
+                font-size: 22px;
+            }
+
+            .notice-card {
+                padding: 14px 14px 14px 12px;
+                gap: 12px;
+            }
+
+            .notice-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+                border-radius: 11px;
+            }
+
+            .notice-title {
+                font-size: 15px;
+            }
+
+            .notice-desc {
+                font-size: 12.5px;
+                -webkit-line-clamp: 2;
+            }
+
+            .notice-actions .btn {
+                padding: 8px 14px;
+                font-size: 12px;
+            }
+
+            .modal-footer {
+                flex-direction: column;
+            }
+
+            .modal-footer .btn {
+                width: 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="wrap nav">
+            <a class="brand" href="index.html" aria-label="MANTOO COMPUTERS home">
+                <img src="./src/logo.jpg" alt="MANTOO COMPUTERS logo" onerror="this.style.display='none'">
+                <span class="brand-text">
+                    <strong>MANTOO <span class="accent">COMPUTERS</span></strong>
+                    <small>CSC &amp; Digital Services</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="products.html">Products</a>
+                <a href="notices.html" aria-current="page">Notices</a>
+                <a href="advertisements.html">Advertisements</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="tel:+918082042836">
+                    <i class="fas fa-phone"></i> Call us
+                </a>
+            </nav>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div class="mobile-menu-panel">
+            <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+
+            <a class="m-link" href="index.html">
+                <span class="m-icon"><i class="fas fa-home"></i></span> Home
+            </a>
+            <a class="m-link" href="services.html">
+                <span class="m-icon"><i class="fas fa-clipboard-list"></i></span> Services
+            </a>
+            <a class="m-link" href="products.html">
+                <span class="m-icon"><i class="fas fa-box-open"></i></span> Products
+            </a>
+            <a class="m-link" href="notices.html">
+                <span class="m-icon"><i class="fas fa-bell"></i></span> Notices
+            </a>
+            <a class="m-link" href="advertisements.html">
+                <span class="m-icon"><i class="fas fa-bullhorn"></i></span> Advertisements
+            </a>
+            <a class="m-link" href="contact.html">
+                <span class="m-icon"><i class="fas fa-map-marker-alt"></i></span> Contact
+            </a>
+            <a class="btn" href="tel:+918082042836">
+                <i class="fas fa-phone"></i> Call +91 80820 42836
+            </a>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="wrap page-hero-inner">
+                <span class="eyebrow">
+                    <span class="dot"></span>
+                    Notices
+                </span>
+                <h1>Latest <span class="accent">Notices</span> &amp; Updates</h1>
+                <p>Important updates, announcements and public notices — stay informed with everything happening at MANTOO COMPUTERS.</p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             FCM NOTIFICATION BANNER
+             ============================================================ -->
+        <div class="wrap">
+            <div class="notify-banner" id="notifyBanner">
+                <div class="notify-banner-left">
+                    <div class="notify-banner-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="notify-banner-text">
+                        <h3>Get notified about new notices</h3>
+                        <p>Enable browser notifications and never miss an important update.</p>
+                    </div>
+                </div>
+                <button type="button" class="btn amber notify-banner-btn" id="enableNotifications">
+                    <i class="fas fa-bell"></i> Enable Notifications
+                </button>
+            </div>
+        </div>
+
+        <!-- FILTER BAR -->
+        <section class="filter-section">
+            <div class="wrap">
+                <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter notices by category">
+                    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Notices</button>
+                    <button class="filter-btn" data-filter="aadhaar" role="tab" aria-selected="false">Aadhaar</button>
+                    <button class="filter-btn" data-filter="pan" role="tab" aria-selected="false">PAN</button>
+                    <button class="filter-btn" data-filter="revenue" role="tab" aria-selected="false">Revenue</button>
+                    <button class="filter-btn" data-filter="general" role="tab" aria-selected="false">General</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTICES LIST -->
+        <section class="notices-section">
+            <div class="wrap">
+                <div class="notices-list" id="noticesList">
+
+                    <!-- Notice 1 -->
+                    <article class="notice-card" data-category="aadhaar"
+                        data-id="notice-1"
+                        data-title="Aadhaar Linking / Seeding Notice"
+                        data-tag="New"
+                        data-tag-class="tag-new"
+                        data-date="2 days ago"
+                        data-category-label="Aadhaar"
+                        data-icon="fa-fingerprint"
+                        data-icon-bg="linear-gradient(135deg, #7c3aed, #6d28d9)"
+                        data-full="Update your Aadhaar linking and NPCI mapping for DBT benefits. Visit us for fast and reliable Aadhaar services.||Please bring your Aadhaar card, linked mobile number and bank passbook for the seeding process. Our team will guide you through the complete process and ensure your DBT benefits are credited correctly.||This service is available during our regular business hours. Contact us for any questions.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #7c3aed, #6d28d9);">
+                            <i class="fas fa-fingerprint"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-new"><i class="fas fa-circle" style="font-size:5px;"></i> New</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 2 days ago</span>
+                                    <span><i class="fas fa-tag"></i> Aadhaar</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">Aadhaar Linking / Seeding Notice</h3>
+                            <p class="notice-desc">Update your Aadhaar linking and NPCI mapping for DBT benefits. Visit us for fast and reliable Aadhaar services.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Notice 2 -->
+                    <article class="notice-card" data-category="pan"
+                        data-id="notice-2"
+                        data-title="PAN Card Correction Camp"
+                        data-tag="Live"
+                        data-tag-class="tag-live"
+                        data-date="5 days ago"
+                        data-category-label="PAN"
+                        data-icon="fa-id-card-clip"
+                        data-icon-bg="linear-gradient(135deg, #2563eb, #1d4ed8)"
+                        data-full="Special camp for PAN correction and new applications — limited slots. Get your PAN card processed quickly.||Please bring your existing PAN card, Aadhaar card and a passport-size photograph for the correction process. Our team will assist you with the complete application.||Limited slots are available — contact us today to reserve your spot.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">
+                            <i class="fas fa-id-card-clip"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-live"><i class="fas fa-circle" style="font-size:5px;"></i> Live</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 5 days ago</span>
+                                    <span><i class="fas fa-tag"></i> PAN</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">PAN Card Correction Camp</h3>
+                            <p class="notice-desc">Special camp for PAN correction and new applications — limited slots. Get your PAN card processed quickly.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Notice 3 -->
+                    <article class="notice-card" data-category="revenue"
+                        data-id="notice-3"
+                        data-title="Land Records (Jamabandi) Update"
+                        data-tag="Govt"
+                        data-tag-class="tag-govt"
+                        data-date="1 week ago"
+                        data-category-label="Revenue"
+                        data-icon="fa-landmark"
+                        data-icon-bg="linear-gradient(135deg, #d97706, #b45309)"
+                        data-full="New revenue extract and land record services now available. Get your Jamabandi, mutation and passbook work done easily.||Please bring your previous land records, Aadhaar card and relevant documents for the revenue extract process. Our team will help you with the complete process.||This service is available during our regular business hours. Contact us for any questions.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #d97706, #b45309);">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-govt"><i class="fas fa-circle" style="font-size:5px;"></i> Govt</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 1 week ago</span>
+                                    <span><i class="fas fa-tag"></i> Revenue</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">Land Records (Jamabandi) Update</h3>
+                            <p class="notice-desc">New revenue extract and land record services now available. Get your Jamabandi, mutation and passbook work done easily.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Notice 4 -->
+                    <article class="notice-card" data-category="general"
+                        data-id="notice-4"
+                        data-title="Passport Seva — Service Update"
+                        data-tag="Info"
+                        data-tag-class="tag-info"
+                        data-date="2 weeks ago"
+                        data-category-label="Passport"
+                        data-icon="fa-passport"
+                        data-icon-bg="linear-gradient(135deg, #64748b, #475569)"
+                        data-full="Passport services are temporarily under maintenance. We will notify once services resume. Sorry for the inconvenience.||For urgent passport-related queries, please contact us directly via WhatsApp or phone. Our team will guide you on the next steps.||We appreciate your patience and understanding.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #64748b, #475569);">
+                            <i class="fas fa-passport"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-info"><i class="fas fa-circle" style="font-size:5px;"></i> Info</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 2 weeks ago</span>
+                                    <span><i class="fas fa-tag"></i> Passport</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">Passport Seva — Service Update</h3>
+                            <p class="notice-desc">Passport services are temporarily under maintenance. We will notify once services resume. Sorry for the inconvenience.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Notice 5 -->
+                    <article class="notice-card" data-category="general"
+                        data-id="notice-5"
+                        data-title="Ayushman Bharat (Golden Card) Camp"
+                        data-tag="Live"
+                        data-tag-class="tag-live"
+                        data-date="3 weeks ago"
+                        data-category-label="Health"
+                        data-icon="fa-heart-pulse"
+                        data-icon-bg="linear-gradient(135deg, #dc2626, #b91c1c)"
+                        data-full="Special camp for Ayushman Bharat card registration and updates. Get free medical treatment up to ₹5 Lakhs.||Please bring your Aadhaar card, ration card and mobile number for the registration process. Our team will help you with the complete application.||Free medical treatment up to ₹5 Lakhs per family per year is available under this scheme.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #dc2626, #b91c1c);">
+                            <i class="fas fa-heart-pulse"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-live"><i class="fas fa-circle" style="font-size:5px;"></i> Live</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 3 weeks ago</span>
+                                    <span><i class="fas fa-tag"></i> Health</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">Ayushman Bharat (Golden Card) Camp</h3>
+                            <p class="notice-desc">Special camp for Ayushman Bharat card registration and updates. Get free medical treatment up to ₹5 Lakhs.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Notice 6 -->
+                    <article class="notice-card" data-category="general"
+                        data-id="notice-6"
+                        data-title="Domicile / Category Certificate Camp"
+                        data-tag="New"
+                        data-tag-class="tag-new"
+                        data-date="1 month ago"
+                        data-category-label="Certificates"
+                        data-icon="fa-stamp"
+                        data-icon-bg="linear-gradient(135deg, #10b981, #059669)"
+                        data-full="Special camp for Domicile, RBA, ST and SC certificates. Apply for your certificates online easily.||Please bring your Aadhaar card, previous certificates and a passport-size photograph for the application process. Our team will guide you through the complete process.||Apply for your certificates online easily with our expert assistance.">
+                        <div class="notice-icon" style="background: linear-gradient(135deg, #10b981, #059669);">
+                            <i class="fas fa-stamp"></i>
+                        </div>
+                        <div class="notice-content">
+                            <div class="notice-head">
+                                <span class="notice-tag tag-new"><i class="fas fa-circle" style="font-size:5px;"></i> New</span>
+                                <div class="notice-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> 1 month ago</span>
+                                    <span><i class="fas fa-tag"></i> Certificates</span>
+                                </div>
+                            </div>
+                            <h3 class="notice-title">Domicile / Category Certificate Camp</h3>
+                            <p class="notice-desc">Special camp for Domicile, RBA, ST and SC certificates. Apply for your certificates online easily.</p>
+                            <div class="notice-actions">
+                                <button type="button" class="btn outline js-view">
+                                    <i class="fas fa-eye"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Empty state -->
+                <div class="empty-state" id="emptyState">
+                    <i class="fas fa-bell-slash"></i>
+                    <p>No notices found in this category.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="wrap">
+                <div class="cta-banner">
+                    <div>
+                        <h2>Have a question about any notice?</h2>
+                        <p>Message us on WhatsApp — we're happy to help with details and guidance.</p>
+                    </div>
+                    <a class="btn amber" href="https://wa.me/918082042836" target="_blank" rel="noopener">
+                        <i class="fab fa-whatsapp"></i> WhatsApp us
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./src/logo.jpg" alt="" onerror="this.style.display='none'">
+                        <div>
+                            <strong>MANTOO COMPUTERS</strong>
+                            <small>CSC &amp; Digital Services</small>
+                        </div>
+                    </div>
+                    <p style="color:#9fd4bd; font-size:14px; max-width:320px; line-height:1.7;">
+                        Your trusted CSC &amp; digital services provider in Feeripora, Shopian, Jammu &amp; Kashmir.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="services.html"><i class="fas fa-clipboard-list"></i> Services</a>
+                    <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+                    <a href="notices.html"><i class="fas fa-bell"></i> Notices</a>
+                    <a href="advertisements.html"><i class="fas fa-bullhorn"></i> Advertisements</a>
+                    <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Get in Touch</h5>
+                    <a href="tel:+918082042836"><i class="fas fa-phone"></i> +91 80820 42836</a>
+                    <a href="https://wa.me/918082042836" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp us</a>
+                    <a href="contact.html"><i class="fas fa-map-marker-alt"></i> Feeripora, Shopian</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> MANTOO COMPUTERS · All rights reserved.</span>
+                <span>Feeripora, Shopian · Jammu &amp; Kashmir – 192303</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING -->
+    <a class="float-btn float-whatsapp" href="https://wa.me/918082042836" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a class="float-btn float-robot" href="contact.html" aria-label="Chat with our assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+    <!-- ============================================================
+         NOTICE MODAL (POPUP)
+         ============================================================ -->
+    <div class="notice-modal" id="noticeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="notice-modal-overlay" id="modalOverlay"></div>
+        <div class="notice-modal-dialog" role="document">
+            <div class="modal-header">
+                <div class="modal-icon" id="modalIcon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <div class="modal-header-text">
+                    <span class="notice-tag tag-new" id="modalTag">Notice</span>
+                    <h2 id="modalTitle">Notice Title</h2>
+                </div>
+                <button class="modal-close" id="modalClose" aria-label="Close notice">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <span><i class="fas fa-calendar-alt"></i> <span id="modalDate">—</span></span>
+                    <span><i class="fas fa-tag"></i> <span id="modalCategory">—</span></span>
+                </div>
+                <div id="modalContent"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn outline" id="modalCloseBtn">
+                    <i class="fas fa-times"></i> Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            'use strict';
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            const header = document.getElementById('siteHeader');
+            let ticking = false;
+            function onScroll() {
+                if (!ticking) {
+                    window.requestAnimationFrame(function() {
+                        header.classList.toggle('scrolled', window.scrollY > 8);
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+
+            /* ============================================================
+               MOBILE MENU
+               ============================================================ */
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileMenuClose = document.getElementById('mobileMenuClose');
+            const body = document.body;
+
+            function openMenu() {
+                hamburgerBtn.classList.add('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'true');
+                mobileMenu.classList.add('open');
+                body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                hamburgerBtn.classList.remove('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'false');
+                mobileMenu.classList.remove('open');
+                body.style.overflow = '';
+            }
+
+            hamburgerBtn.addEventListener('click', function() {
+                mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
+            });
+            mobileMenuClose.addEventListener('click', closeMenu);
+            mobileMenu.addEventListener('click', function(e) {
+                if (e.target === mobileMenu) closeMenu();
+            });
+            mobileMenu.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', closeMenu);
+            });
+
+            /* ============================================================
+               FILTER NOTICES
+               ============================================================ */
+            const filterBar = document.getElementById('filterBar');
+            const noticesList = document.getElementById('noticesList');
+            const emptyState = document.getElementById('emptyState');
+            const noticeCards = noticesList.querySelectorAll('.notice-card');
+
+            filterBar.addEventListener('click', function(e) {
+                const btn = e.target.closest('.filter-btn');
+                if (!btn) return;
+
+                filterBar.querySelectorAll('.filter-btn').forEach(function(b) {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-selected', 'false');
+                });
+                btn.classList.add('active');
+                btn.setAttribute('aria-selected', 'true');
+
+                const filter = btn.dataset.filter;
+                let visibleCount = 0;
+
+                noticeCards.forEach(function(card) {
+                    const cat = card.dataset.category;
+                    const show = (filter === 'all' || cat === filter);
+                    card.style.display = show ? '' : 'none';
+                    if (show) visibleCount++;
+                });
+
+                emptyState.classList.toggle('show', visibleCount === 0);
+            });
+
+            /* ============================================================
+               NOTICE MODAL
+               ============================================================ */
+            const modal = document.getElementById('noticeModal');
+            const modalOverlay = document.getElementById('modalOverlay');
+            const modalClose = document.getElementById('modalClose');
+            const modalCloseBtn = document.getElementById('modalCloseBtn');
+            const modalIcon = document.getElementById('modalIcon');
+            const modalTag = document.getElementById('modalTag');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalDate = document.getElementById('modalDate');
+            const modalCategory = document.getElementById('modalCategory');
+            const modalContent = document.getElementById('modalContent');
+
+            function openModal(card) {
+                const iconClass = card.dataset.icon || 'fa-bell';
+                const iconBg = card.dataset.iconBg || 'linear-gradient(135deg, #1a7a58, #0f4d3a)';
+                modalIcon.innerHTML = '<i class="fas ' + iconClass + '"></i>';
+                modalIcon.style.background = iconBg;
+
+                const tagText = card.dataset.tag || 'Notice';
+                const tagClass = card.dataset.tagClass || 'tag-new';
+                modalTag.className = 'notice-tag ' + tagClass;
+                modalTag.innerHTML = '<i class="fas fa-circle" style="font-size:5px;"></i> ' + tagText;
+
+                modalTitle.textContent = card.dataset.title || 'Notice';
+                modalDate.textContent = card.dataset.date || '—';
+                modalCategory.textContent = card.dataset.categoryLabel || '—';
+
+                const full = card.dataset.full || '';
+                const parts = full.split('||').map(function(p) { return p.trim(); }).filter(Boolean);
+                let html = '';
+                parts.forEach(function(part, index) {
+                    if (index === 0) {
+                        html += '<p>' + part + '</p>';
+                    } else if (index === 1) {
+                        html += '<div class="highlight-box"><strong>Please note:</strong> ' + part + '</div>';
+                    } else {
+                        html += '<p>' + part + '</p>';
+                    }
+                });
+                modalContent.innerHTML = html;
+
+                modal.classList.add('open');
+                modal.setAttribute('aria-hidden', 'false');
+                body.classList.add('modal-open');
+                setTimeout(function() { modalClose.focus(); }, 350);
+            }
+
+            function closeModal() {
+                modal.classList.remove('open');
+                modal.setAttribute('aria-hidden', 'true');
+                body.classList.remove('modal-open');
+            }
+
+            document.querySelectorAll('.js-view').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const card = this.closest('.notice-card');
+                    if (card) openModal(card);
+                });
+            });
+
+            modalClose.addEventListener('click', closeModal);
+            modalCloseBtn.addEventListener('click', closeModal);
+            modalOverlay.addEventListener('click', closeModal);
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    if (modal.classList.contains('open')) closeModal();
+                    if (mobileMenu.classList.contains('open')) closeMenu();
+                }
+            });
+        })();
+    </script>
+
+    <!-- ============================================================
+         FIREBASE CLOUD MESSAGING (FCM) — PUSH NOTIFICATIONS
+         ============================================================ -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getMessaging, getToken, onMessage } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging.js";
+        import { getDatabase, ref, set } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyBqXK18oDI4i9S-YnAa6qeuc5YAZcVM-wQ",
+            authDomain: "mcomputers.firebaseapp.com",
+            databaseURL: "https://mcomputers-default-rtdb.firebaseio.com",
+            projectId: "mcomputers",
+            storageBucket: "mcomputers.firebasestorage.app",
+            messagingSenderId: "732900157610",
+            appId: "1:732900157610:web:f671760521e187d05ac8d3"
+        };
+
+        const VAPID_KEY = "BLauq1Cdd2KSHjFVAUC-Nd5vConqrnkpoTNXoFUXUiVTg-ROjqgU4cWt8gszyOj0Yig74D0vfcFu22fID6A5IDs";
+
+        const app = initializeApp(firebaseConfig);
+        const messaging = getMessaging(app);
+        const db = getDatabase(app);
+
+        const enableBtn = document.getElementById('enableNotifications');
+        const banner = document.getElementById('notifyBanner');
+
+        function hideBanner() {
+            if (!banner) return;
+            banner.style.transition = 'opacity .4s ease, transform .4s ease';
+            banner.style.opacity = '0';
+            banner.style.transform = 'translateY(-10px)';
+            setTimeout(function() { banner.classList.add('hidden'); }, 400);
+        }
+
+        function markEnabled() {
+            enableBtn.classList.add('enabled');
+            enableBtn.innerHTML = '<i class="fas fa-check-circle"></i> Notifications Enabled';
+            enableBtn.disabled = true;
+        }
+
+        async function registerSW() {
+            if (!('serviceWorker' in navigator)) {
+                throw new Error('Service workers are not supported in this browser.');
+            }
+            const registration = await navigator.serviceWorker.register('/firebase-messaging-sw.js', {
+                scope: '/firebase-cloud-messaging-push-scope'
+            });
+            await navigator.serviceWorker.ready;
+            return registration;
+        }
+
+        async function saveToken() {
+            const swRegistration = await registerSW();
+            const token = await getToken(messaging, {
+                vapidKey: VAPID_KEY,
+                serviceWorkerRegistration: swRegistration
+            });
+            if (!token) {
+                throw new Error('No FCM token available. Make sure notifications are allowed.');
+            }
+            await set(ref(db, 'fcmTokens/' + token), {
+                token: token,
+                createdAt: new Date().toISOString(),
+                userAgent: navigator.userAgent
+            });
+            console.log('FCM token saved:', token);
+            return token;
+        }
+
+        // Check current permission state on load
+        if (!('Notification' in window)) {
+            enableBtn.innerHTML = '<i class="fas fa-bell-slash"></i> Not Supported';
+            enableBtn.disabled = true;
+        } else if (Notification.permission === 'granted') {
+            markEnabled();
+            saveToken()
+                .then(hideBanner)
+                .catch(function(err) { console.warn('Silent token refresh failed:', err); });
+        } else if (Notification.permission === 'denied') {
+            enableBtn.classList.add('enabled');
+            enableBtn.innerHTML = '<i class="fas fa-bell-slash"></i> Notifications Blocked';
+            enableBtn.disabled = true;
+        }
+
+        // Click handler
+        enableBtn.addEventListener('click', async function() {
+            if (enableBtn.disabled) return;
+
+            try {
+                const permission = await Notification.requestPermission();
+                if (permission !== 'granted') {
+                    alert('Notification permission was not granted. You can enable it from your browser settings.');
+                    return;
+                }
+
+                enableBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enabling...';
+                enableBtn.disabled = true;
+
+                await saveToken();
+                markEnabled();
+                hideBanner();
+            } catch (err) {
+                console.error('Error enabling notifications:', err);
+                enableBtn.disabled = false;
+                enableBtn.innerHTML = '<i class="fas fa-bell"></i> Enable Notifications';
+                alert('Could not enable notifications. Please check the console for details.');
+            }
+        });
+
+        // Foreground notifications
+        onMessage(messaging, function(payload) {
+            console.log('Foreground message received:', payload);
+            const n = payload.notification || {};
+            const title = n.title || 'MANTOO COMPUTERS';
+            const body = n.body || 'You have a new notice.';
+            const icon = n.icon || './src/logo.jpg';
+
+            if ('Notification' in window && Notification.permission === 'granted') {
+                new Notification(title, { body: body, icon: icon });
+            }
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MANTOO COMPUTERS Advertisements — Latest offers, announcements and promotions in Feeripora, Shopian.">
+    <meta name="theme-color" content="#0b3d2e">
+    <title>Advertisements | MANTOO COMPUTERS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --forest-950: #06251c;
+            --forest-900: #0b3d2e;
+            --forest-800: #0f4d3a;
+            --forest-700: #146348;
+            --forest-600: #1a7a58;
+            --forest-500: #22946b;
+            --mint-100: #e3f5ec;
+            --mint-50: #f0faf5;
+            --amber-500: #f59e0b;
+            --amber-600: #d97706;
+            --amber-400: #fbbf24;
+            --amber-50: #fffbeb;
+            --ink: #10231c;
+            --ink-soft: #3d5a4f;
+            --muted: #5f7a6f;
+            --line: #d9e8e1;
+            --line-soft: #e9f2ee;
+            --bg: #f4faf7;
+            --white: #ffffff;
+            --blue: #2563eb;
+            --red: #dc2626;
+            --shadow-xs: 0 1px 2px rgba(6, 37, 28, .04);
+            --shadow-sm: 0 2px 10px rgba(6, 37, 28, .05);
+            --shadow-md: 0 10px 30px rgba(6, 37, 28, .09);
+            --shadow-lg: 0 24px 60px rgba(6, 37, 28, .14);
+            --r-sm: 10px;
+            --r: 16px;
+            --r-lg: 24px;
+            --r-xl: 32px;
+            --ease: cubic-bezier(.4, 0, .2, 1);
+            --ease-out: cubic-bezier(.16, 1, .3, 1);
+            --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+            --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            --header-h: 76px;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.65;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            min-height: 100dvh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .wrap {
+            width: min(1160px, 92%);
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+        header.site-header {
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(217, 232, 225, .8);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: box-shadow .35s var(--ease), background .35s var(--ease);
+        }
+
+        header.site-header.scrolled {
+            background: rgba(255, 255, 255, .98);
+            box-shadow: 0 8px 32px rgba(6, 37, 28, .1);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: var(--header-h);
+            transition: min-height .35s var(--ease);
+        }
+
+        header.site-header.scrolled .nav {
+            min-height: 66px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--mint-50), var(--mint-100));
+            padding: 4px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 10px rgba(11, 61, 46, .12);
+            transition: transform .4s var(--ease-spring);
+        }
+
+        .brand:hover img {
+            transform: rotate(-5deg) scale(1.06);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .brand-text strong {
+            font-family: var(--font-display);
+            font-size: 16.5px;
+            font-weight: 800;
+            color: var(--forest-800);
+        }
+
+        .brand-text strong .accent {
+            color: var(--amber-600);
+        }
+
+        .brand-text small {
+            font-size: 9.5px;
+            letter-spacing: 1.4px;
+            color: var(--muted);
+            font-weight: 700;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            font-size: 14px;
+            font-weight: 600;
+            background: var(--mint-50);
+            padding: 5px;
+            border-radius: 100px;
+            border: 1px solid var(--line-soft);
+        }
+
+        .nav-links a {
+            padding: 9px 15px;
+            border-radius: 100px;
+            color: var(--ink-soft);
+            transition: color .25s, background .25s, box-shadow .25s;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links a[aria-current="page"] {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links .btn {
+            margin-left: 8px;
+            padding: 10px 20px;
+            font-size: 14px;
+            border-radius: 100px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-family: var(--font-display);
+            background: var(--forest-600);
+            color: var(--white);
+            border: 0;
+            cursor: pointer;
+            transition: background .2s, transform .2s var(--ease-spring), box-shadow .25s var(--ease);
+            font-size: 15px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: var(--forest-700);
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .28);
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0) scale(.985);
+        }
+
+        .btn i {
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .btn.outline {
+            background: transparent;
+            color: var(--ink);
+            border: 1.5px solid var(--line);
+        }
+
+        .btn.outline:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+            box-shadow: none;
+        }
+
+        .btn.amber {
+            background: linear-gradient(135deg, var(--amber-500), var(--amber-600));
+            color: #fff;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, .25);
+        }
+
+        .btn.amber:hover {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            box-shadow: 0 10px 30px rgba(245, 158, 11, .35);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--line-soft);
+            background: var(--mint-50);
+            cursor: pointer;
+            border-radius: 13px;
+            transition: background .2s;
+            flex-shrink: 0;
+        }
+
+        .hamburger:hover {
+            background: var(--mint-100);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 20px;
+            height: 2.5px;
+            background: var(--forest-800);
+            border-radius: 2px;
+            transition: transform .4s var(--ease-spring), opacity .25s var(--ease);
+            transform-origin: center;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
+
+        /* MOBILE MENU */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(6, 37, 28, .55);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .4s var(--ease), visibility .4s var(--ease);
+            overflow: hidden;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-menu-panel {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: min(340px, 88%);
+            height: 100%;
+            max-height: 100dvh;
+            background: var(--white);
+            padding: 86px 22px 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            transform: translateX(100%);
+            transition: transform .45s var(--ease-out);
+            box-shadow: -16px 0 50px rgba(0, 0, 0, .2);
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+        }
+
+        .mobile-menu.open .mobile-menu-panel {
+            transform: translateX(0);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 22px;
+            right: 22px;
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            border: none;
+            background: var(--mint-50);
+            color: var(--forest-800);
+            font-size: 19px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background .2s, transform .35s var(--ease-spring);
+        }
+
+        .mobile-menu-close:hover {
+            background: var(--mint-100);
+            transform: rotate(90deg);
+        }
+
+        .mobile-menu-panel a.m-link {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 14px;
+            border-radius: 13px;
+            font-size: 15.5px;
+            font-weight: 600;
+            color: var(--forest-800);
+            transition: background .2s, color .2s, transform .25s var(--ease);
+        }
+
+        .mobile-menu-panel a.m-link:hover {
+            background: var(--mint-50);
+            color: var(--forest-700);
+            transform: translateX(4px);
+        }
+
+        .mobile-menu-panel a.m-link .m-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            background: var(--mint-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 16px;
+            color: var(--forest-700);
+        }
+
+        .mobile-menu-panel .btn {
+            margin-top: 14px;
+            padding: 15px 20px;
+            font-size: 15.5px;
+            justify-content: center;
+        }
+
+        /* PAGE HERO */
+        .page-hero {
+            background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 45%, var(--forest-600) 100%);
+            color: #fff;
+            padding: 72px 0 80px;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -55%;
+            right: -10%;
+            width: 560px;
+            height: 560px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .14), transparent 66%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page-hero-inner {
+            max-width: 680px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: var(--amber-400);
+            margin-bottom: 14px;
+            background: rgba(245, 158, 11, .1);
+            padding: 7px 15px;
+            border-radius: 100px;
+            border: 1px solid rgba(245, 158, 11, .25);
+        }
+
+        .eyebrow .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--amber-400);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: .6;
+                transform: scale(1.3);
+            }
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.08;
+            letter-spacing: -1.8px;
+            margin-bottom: 14px;
+        }
+
+        .page-hero h1 .accent {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .page-hero p {
+            color: #d6ebe0;
+            font-size: clamp(15px, 1.8vw, 17px);
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        /* ADS LIST */
+        .ads-section {
+            padding: 56px 0 84px;
+        }
+
+        .ads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .ad-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--r-lg);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform .4s var(--ease-out), box-shadow .4s var(--ease), border-color .3s;
+            box-shadow: var(--shadow-xs);
+            position: relative;
+        }
+
+        .ad-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .ad-media {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background: var(--mint-50);
+        }
+
+        .ad-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .6s var(--ease-out);
+        }
+
+        .ad-card:hover .ad-media img {
+            transform: scale(1.08);
+        }
+
+        .ad-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: var(--red);
+            color: #fff;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 100px;
+            letter-spacing: .5px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, .35);
+            z-index: 2;
+            animation: blink 1.6s ease-in-out infinite;
+        }
+
+        .ad-tag.offer {
+            background: var(--amber-500);
+            box-shadow: 0 4px 12px rgba(245, 158, 11, .35);
+            animation: none;
+        }
+
+        .ad-tag.info {
+            background: var(--forest-600);
+            box-shadow: 0 4px 12px rgba(20, 99, 72, .3);
+            animation: none;
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: .6;
+            }
+        }
+
+        .ad-body {
+            padding: 22px 22px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex: 1;
+        }
+
+        .ad-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--muted);
+            flex-wrap: wrap;
+        }
+
+        .ad-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .ad-meta i {
+            font-size: 10px;
+            color: var(--amber-600);
+        }
+
+        .ad-title {
+            font-family: var(--font-display);
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.3;
+            letter-spacing: -.3px;
+        }
+
+        .ad-desc {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.65;
+            flex: 1;
+        }
+
+        .ad-actions {
+            display: flex;
+            gap: 8px;
+            margin-top: 6px;
+            flex-wrap: wrap;
+        }
+
+        .ad-actions .btn {
+            padding: 10px 16px;
+            font-size: 13px;
+            border-radius: 100px;
+            flex: 1;
+            min-width: 110px;
+        }
+
+        /* CTA BANNER */
+        .cta-section {
+            padding: 0 0 84px;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 40%, var(--forest-600) 100%);
+            border-radius: var(--r-xl);
+            padding: 52px 44px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 26px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 32px 80px rgba(6, 37, 28, .3);
+        }
+
+        .cta-banner::after {
+            content: '';
+            position: absolute;
+            top: -55%;
+            right: -8%;
+            width: 480px;
+            height: 480px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .16), transparent 66%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .cta-banner>div {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-banner h2 {
+            color: #fff;
+            margin: 0 0 8px;
+            font-size: clamp(22px, 3.4vw, 32px);
+            letter-spacing: -1px;
+        }
+
+        .cta-banner p {
+            color: #c9e8da;
+            margin: 0;
+            font-size: clamp(14px, 1.6vw, 16px);
+        }
+
+        .cta-banner .btn {
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+            padding: 15px 28px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--forest-950);
+            color: #c9e8da;
+            padding: 52px 0 30px;
+            font-size: 14px;
+            margin-top: auto;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--amber-500), transparent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 32px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 14px;
+        }
+
+        .footer-brand img {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, .08);
+            padding: 4px;
+        }
+
+        .footer-brand strong {
+            font-family: var(--font-display);
+            font-size: 16px;
+        }
+
+        .footer-brand small {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            color: #9fd4bd;
+            font-weight: 600;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .footer-col h5 {
+            font-family: var(--font-display);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+        }
+
+        .footer-col a,
+        .footer-col p {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 6px 0;
+            color: #c9e8da;
+            transition: color .2s, transform .25s var(--ease);
+            font-size: 14px;
+        }
+
+        .footer-col a:hover {
+            color: var(--amber-400);
+            transform: translateX(4px);
+        }
+
+        .footer-col i {
+            color: var(--amber-400);
+            font-size: 13px;
+            margin-top: 3px;
+            width: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .09);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 13px;
+            color: #9fd4bd;
+        }
+
+        /* FLOATING */
+        .float-btn {
+            position: fixed;
+            bottom: 26px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #fff;
+            z-index: 90;
+            transition: transform .3s var(--ease-spring), box-shadow .3s;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .float-whatsapp {
+            right: 24px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, .4);
+        }
+
+        .float-robot {
+            left: 24px;
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .35);
+            position: relative;
+        }
+
+        .float-robot::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid rgba(245, 158, 11, .5);
+            animation: robotRing 2.4s ease-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes robotRing {
+            0% {
+                transform: scale(1);
+                opacity: .7;
+            }
+
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--amber-500);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav {
+                min-height: 68px;
+            }
+
+            .brand img {
+                width: 44px;
+                height: 44px;
+            }
+
+            .brand-text strong {
+                font-size: 15px;
+            }
+
+            .brand-text small {
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .page-hero {
+                padding: 52px 0 56px;
+            }
+
+            .ads-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .cta-banner {
+                padding: 36px 24px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .cta-banner .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 26px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .wrap {
+                width: 94%;
+            }
+
+            :root {
+                --header-h: 64px;
+            }
+
+            .brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .brand-text strong {
+                font-size: 14px;
+            }
+
+            .mobile-menu-panel {
+                width: 100%;
+                padding: 78px 18px 28px;
+            }
+
+            .float-btn {
+                width: 52px;
+                height: 52px;
+                font-size: 22px;
+            }
+
+            .ad-actions {
+                flex-direction: column;
+            }
+
+            .ad-actions .btn {
+                width: 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="wrap nav">
+            <a class="brand" href="index.html" aria-label="MANTOO COMPUTERS home">
+                <img src="./src/logo.jpg" alt="MANTOO COMPUTERS logo" onerror="this.style.display='none'">
+                <span class="brand-text">
+                    <strong>MANTOO <span class="accent">COMPUTERS</span></strong>
+                    <small>CSC &amp; Digital Services</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="products.html">Products</a>
+                <a href="advertisements.html" aria-current="page">Advertisements</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="tel:+918082042836">
+                    <i class="fas fa-phone"></i> Call us
+                </a>
+            </nav>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div class="mobile-menu-panel">
+            <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+
+            <a class="m-link" href="index.html">
+                <span class="m-icon"><i class="fas fa-home"></i></span> Home
+            </a>
+            <a class="m-link" href="services.html">
+                <span class="m-icon"><i class="fas fa-clipboard-list"></i></span> Services
+            </a>
+            <a class="m-link" href="products.html">
+                <span class="m-icon"><i class="fas fa-box-open"></i></span> Products
+            </a>
+            <a class="m-link" href="advertisements.html">
+                <span class="m-icon"><i class="fas fa-bullhorn"></i></span> Advertisements
+            </a>
+            <a class="m-link" href="contact.html">
+                <span class="m-icon"><i class="fas fa-map-marker-alt"></i></span> Contact
+            </a>
+            <a class="btn" href="tel:+918082042836">
+                <i class="fas fa-phone"></i> Call +91 80820 42836
+            </a>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="wrap page-hero-inner">
+                <span class="eyebrow">
+                    <span class="dot"></span>
+                    Advertisements
+                </span>
+                <h1>Latest <span class="accent">Offers</span> &amp; Announcements</h1>
+                <p>Stay updated with our newest promotions, offers and important announcements — all in one place.</p>
+            </div>
+        </section>
+
+        <!-- ADS -->
+        <section class="ads-section">
+            <div class="wrap">
+                <div class="ads-grid" id="adsGrid">
+
+                    <!-- Ad 1 -->
+                    <article class="ad-card" id="ad-1"
+                        data-title="Computer Courses Admission Open"
+                        data-desc="Admissions open for professional computer & IT courses — limited seats available.">
+                        <div class="ad-media">
+                            <span class="ad-tag">New</span>
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Computer courses admission open" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Just now</span>
+                                <span><i class="fas fa-tag"></i> Education</span>
+                            </div>
+                            <h3 class="ad-title">Computer Courses Admission Open</h3>
+                            <p class="ad-desc">Admissions open for professional computer &amp; IT courses — limited seats available. Enroll now and boost your career.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-1">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-1">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ad 2 -->
+                    <article class="ad-card" id="ad-2"
+                        data-title="Personalized Photo Frames — Special Discount"
+                        data-desc="Custom photo frames in all sizes — special discount this month.">
+                        <div class="ad-media">
+                            <span class="ad-tag offer">Offer</span>
+                            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="Personalized photo frames offer" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> 3 days ago</span>
+                                <span><i class="fas fa-tag"></i> Products</span>
+                            </div>
+                            <h3 class="ad-title">Personalized Photo Frames — Special Discount</h3>
+                            <p class="ad-desc">Custom photo frames in all sizes — special discount this month. Perfect for gifts and lasting memories.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-2">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-2">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ad 3 -->
+                    <article class="ad-card" id="ad-3"
+                        data-title="Aadhaar Linking / Seeding Notice"
+                        data-desc="Update your Aadhaar linking and NPCI mapping for DBT benefits.">
+                        <div class="ad-media">
+                            <span class="ad-tag info">Announcement</span>
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Aadhaar linking notice" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> 5 days ago</span>
+                                <span><i class="fas fa-tag"></i> Aadhaar</span>
+                            </div>
+                            <h3 class="ad-title">Aadhaar Linking / Seeding Notice</h3>
+                            <p class="ad-desc">Update your Aadhaar linking and NPCI mapping for DBT benefits. Visit us for fast and reliable Aadhaar services.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-3">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-3">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ad 4 -->
+                    <article class="ad-card" id="ad-4"
+                        data-title="Printing & Photocopy — Flat Discount"
+                        data-desc="Get flat discounts on color printing, photocopy and lamination services.">
+                        <div class="ad-media">
+                            <span class="ad-tag offer">Offer</span>
+                            <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80" alt="Printing discount" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> 1 week ago</span>
+                                <span><i class="fas fa-tag"></i> Printing</span>
+                            </div>
+                            <h3 class="ad-title">Printing &amp; Photocopy — Flat Discount</h3>
+                            <p class="ad-desc">Get flat discounts on color printing, photocopy and lamination services. Limited period offer — visit us today.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-4">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-4">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ad 5 -->
+                    <article class="ad-card" id="ad-5"
+                        data-title="PAN Card Correction Camp"
+                        data-desc="Special camp for PAN correction and new applications — limited slots.">
+                        <div class="ad-media">
+                            <span class="ad-tag info">Announcement</span>
+                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="PAN card correction camp" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> 1 week ago</span>
+                                <span><i class="fas fa-tag"></i> PAN</span>
+                            </div>
+                            <h3 class="ad-title">PAN Card Correction Camp</h3>
+                            <p class="ad-desc">Special camp for PAN correction and new applications — limited slots. Get your PAN card processed quickly.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-5">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-5">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ad 6 -->
+                    <article class="ad-card" id="ad-6"
+                        data-title="Digital Accessories — New Stock Arrived"
+                        data-desc="USB drives, HDMI cables, wireless mice and more — new stock arrived.">
+                        <div class="ad-media">
+                            <span class="ad-tag">New</span>
+                            <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?auto=format&fit=crop&w=800&q=80" alt="USB drives and accessories" loading="lazy">
+                        </div>
+                        <div class="ad-body">
+                            <div class="ad-meta">
+                                <span><i class="fas fa-calendar-alt"></i> 2 weeks ago</span>
+                                <span><i class="fas fa-tag"></i> Accessories</span>
+                            </div>
+                            <h3 class="ad-title">Digital Accessories — New Stock Arrived</h3>
+                            <p class="ad-desc">USB drives, HDMI cables, wireless mice and more — new stock arrived at our store. Visit us to explore.</p>
+                            <div class="ad-actions">
+                                <button type="button" class="btn outline js-enquire" data-ad-id="ad-6">
+                                    <i class="fas fa-question-circle"></i> Enquire
+                                </button>
+                                <button type="button" class="btn amber js-apply" data-ad-id="ad-6">
+                                    <i class="fas fa-paper-plane"></i> Apply
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="wrap">
+                <div class="cta-banner">
+                    <div>
+                        <h2>Want to know more about any offer?</h2>
+                        <p>Message us on WhatsApp — we're happy to help with details and pricing.</p>
+                    </div>
+                    <a class="btn amber" href="https://wa.me/918082042836" target="_blank" rel="noopener">
+                        <i class="fab fa-whatsapp"></i> WhatsApp us
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./src/logo.jpg" alt="" onerror="this.style.display='none'">
+                        <div>
+                            <strong>MANTOO COMPUTERS</strong>
+                            <small>CSC &amp; Digital Services</small>
+                        </div>
+                    </div>
+                    <p style="color:#9fd4bd; font-size:14px; max-width:320px; line-height:1.7;">
+                        Your trusted CSC &amp; digital services provider in Feeripora, Shopian, Jammu &amp; Kashmir.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="services.html"><i class="fas fa-clipboard-list"></i> Services</a>
+                    <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+                    <a href="advertisements.html"><i class="fas fa-bullhorn"></i> Advertisements</a>
+                    <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Get in Touch</h5>
+                    <a href="tel:+918082042836"><i class="fas fa-phone"></i> +91 80820 42836</a>
+                    <a href="https://wa.me/918082042836" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp us</a>
+                    <a href="contact.html"><i class="fas fa-map-marker-alt"></i> Feeripora, Shopian</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> MANTOO COMPUTERS · All rights reserved.</span>
+                <span>Feeripora, Shopian · Jammu &amp; Kashmir – 192303</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING -->
+    <a class="float-btn float-whatsapp" href="https://wa.me/918082042836" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a class="float-btn float-robot" href="contact.html" aria-label="Chat with our assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+    <script>
+        (function() {
+            'use strict';
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            const header = document.getElementById('siteHeader');
+            let ticking = false;
+            function onScroll() {
+                if (!ticking) {
+                    window.requestAnimationFrame(function() {
+                        header.classList.toggle('scrolled', window.scrollY > 8);
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileMenuClose = document.getElementById('mobileMenuClose');
+            const body = document.body;
+
+            function openMenu() {
+                hamburgerBtn.classList.add('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'true');
+                mobileMenu.classList.add('open');
+                body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                hamburgerBtn.classList.remove('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'false');
+                mobileMenu.classList.remove('open');
+                body.style.overflow = '';
+            }
+
+            hamburgerBtn.addEventListener('click', function() {
+                mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
+            });
+            mobileMenuClose.addEventListener('click', closeMenu);
+            mobileMenu.addEventListener('click', function(e) {
+                if (e.target === mobileMenu) closeMenu();
+            });
+            mobileMenu.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', closeMenu);
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && mobileMenu.classList.contains('open')) closeMenu();
+            });
+
+            /* ============================================================
+               WHATSAPP PREFILLED MESSAGES — ENQUIRE & APPLY
+               ============================================================ */
+            const WHATSAPP_NUMBER = '918082042836';
+
+            function buildMessage(type, adTitle, adDesc) {
+                const cleanTitle = (adTitle || '').trim();
+                const cleanDesc = (adDesc || '').trim();
+
+                if (type === 'enquire') {
+                    return 'Hello MANTOO COMPUTERS, can I know more about this advertisement?\n\n' +
+                        '📢 Advertisement: ' + cleanTitle + '\n' +
+                        (cleanDesc ? '📝 Details: ' + cleanDesc + '\n\n' : '\n') +
+                        'Please share more information about this. Thank you!';
+                }
+
+                if (type === 'apply') {
+                    return 'Hello MANTOO COMPUTERS, I want to apply for this advertisement.\n\n' +
+                        '📢 Advertisement: ' + cleanTitle + '\n' +
+                        (cleanDesc ? '📝 Details: ' + cleanDesc + '\n\n' : '\n') +
+                        'Please guide me through the application process. Thank you!';
+                }
+
+                return 'Hello MANTOO COMPUTERS, I have a question.';
+            }
+
+            function openWhatsApp(type, card) {
+                const title = card.getAttribute('data-title') || '';
+                const desc = card.getAttribute('data-desc') || '';
+                const msg = buildMessage(type, title, desc);
+                const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
+                window.open(url, '_blank', 'noopener');
+            }
+
+            // Attach to all Enquire / Apply buttons
+            document.querySelectorAll('.js-enquire').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const card = this.closest('.ad-card');
+                    if (card) openWhatsApp('enquire', card);
+                });
+            });
+
+            document.querySelectorAll('.js-apply').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const card = this.closest('.ad-card');
+                    if (card) openWhatsApp('apply', card);
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
